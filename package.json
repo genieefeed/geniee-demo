@@ -1,0 +1,8 @@
+﻿{
+  "name": "geniee-tiktok-oauth-demo",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "node-fetch": "3.3.2"
+  }
+}
